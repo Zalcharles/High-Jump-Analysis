@@ -1,0 +1,255 @@
+rank_at_mark,height_m,altitude_aided,athlete,nationality,birth_date,competition_position,venue,date,year,approx_age
+1,2.45,False,Javier Sotomayor,CUB,1967-10-13,1,Salamanca,1993-07-27,1993,26
+2,2.44,False,Javier Sotomayor,CUB,1967-10-13,1,San Juan,1989-07-29,1989,22
+3,2.43,False,Javier Sotomayor,CUB,1967-10-13,1,Salamanca,1988-09-08,1988,21
+3,2.43,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Bruxelles,2014-09-05,2014,23
+5,2.42,False,Patrik Sjöberg,SWE,1965-01-05,1,Stockholm,1987-06-30,1987,22
+5,2.42,False,Javier Sotomayor,CUB,1967-10-13,1,Sevilla,1994-06-05,1994,27
+5,2.42,False,Bogdan Bondarenko,UKR,1989-08-30,1,New York City,2014-06-14,2014,25
+5,2.42,False,Mutaz Essa Barshim,QAT,1991-06-24,2,New York City,2014-06-14,2014,23
+9,2.41,False,Igor Paklin,KGZ,1963-06-15,1,Kobe,1985-09-04,1985,22
+9,2.41,False,Javier Sotomayor,CUB,1967-10-13,1,La Habana,1994-06-25,1994,27
+9,2.41,False,Javier Sotomayor,CUB,1967-10-13,1,London,1994-07-15,1994,27
+9,2.41,False,Bogdan Bondarenko,UKR,1989-08-30,1,Lausanne,2013-07-04,2013,24
+9,2.41,False,Bogdan Bondarenko,UKR,1989-08-30,1,Moskva,2013-08-15,2013,24
+9,2.41,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Roma,2014-06-05,2014,23
+9,2.41,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eberstadt,2014-08-22,2014,23
+9,2.41,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eugene,2015-05-30,2015,24
+17,2.4,False,Rudolf Povarnitsyn,UKR,1962-06-13,1,Donetsk,1985-08-11,1985,23
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,La Habana,1989-03-12,1989,22
+17,2.4,False,Patrik Sjöberg,SWE,1965-01-05,1,Bruxelles,1989-08-05,1989,24
+17,2.4,True,Javier Sotomayor,CUB,1967-10-13,1,Bogotá,1989-08-13,1989,22
+17,2.4,False,Sorin Matei,ROU,1963-07-06,1,Bratislava,1990-06-20,1990,27
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Saint-Denis,1991-07-19,1991,24
+17,2.4,False,Charles Austin,USA,1967-12-19,1,Zürich,1991-08-07,1991,24
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,La Habana,1993-05-22,1993,26
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,London,1993-07-23,1993,26
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Stuttgart,1993-08-22,1993,26
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Eberstadt,1994-07-10,1994,27
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Nice,1994-07-18,1994,27
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Sankt Peterburg,1994-07-29,1994,27
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,London,1994-09-11,1994,27
+17,2.4,False,Javier Sotomayor,CUB,1967-10-13,1,Mar del Plata,1995-03-25,1995,28
+17,2.4,False,Vyacheslav Voronin,RUS,1974-04-05,1,London,2000-08-05,2000,26
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eugene,2013-06-01,2013,22
+17,2.4,False,Derek Drouin,CAN,1990-03-06,1,Des Moines,2014-04-25,2014,24
+17,2.4,False,Bogdan Bondarenko,UKR,1989-08-30,1,Tokyo,2014-05-11,2014,25
+17,2.4,False,Bogdan Bondarenko,UKR,1989-08-30,1,Lausanne,2014-07-03,2014,25
+17,2.4,False,Andrey Protsenko,UKR,1988-05-20,2,Lausanne,2014-07-03,2014,26
+17,2.4,False,Bogdan Bondarenko,UKR,1989-08-30,1,Monaco,2014-07-18,2014,25
+17,2.4,False,Bogdan Bondarenko,UKR,1989-08-30,2,Bruxelles,2014-09-05,2014,25
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Opole,2016-06-11,2016,25
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Birmingham,2017-08-20,2017,26
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eberstadt,2017-08-27,2017,26
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Ad-Dawhah,2018-05-04,2018,27
+17,2.4,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Székesfehérvár,2018-07-02,2018,27
+17,2.4,False,Danyil Lysenko,RUS,1997-05-19,1,Monaco,2018-07-20,2018,21
+46,2.39,False,Zhu Jianhua,CHN,1963-05-29,1,Eberstadt,1984-06-10,1984,21
+46,2.39,False,Patrik Sjöberg,SWE,1965-01-05,1,Göteborg,1987-06-27,1987,22
+46,2.39,False,Hollis Conway,USA,1967-01-08,1,Norman,1989-07-30,1989,22
+46,2.39,False,Javier Sotomayor,CUB,1967-10-13,1,Pau,1993-06-26,1993,26
+46,2.39,False,Charles Austin,USA,1967-12-19,1,Atlanta,1996-07-28,1996,29
+46,2.39,False,Ivan Ukhov,RUS,1986-03-29,1,Cheboksary,2012-07-05,2012,26
+46,2.39,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Lausanne,2012-08-23,2012,21
+46,2.39,False,Bogdan Bondarenko,UKR,1989-08-30,1,Marrakesh,2014-06-08,2014,25
+46,2.39,False,Gianmarco Tamberi,ITA,1992-06-01,1,Monaco,2016-07-15,2016,24
+55,2.38,False,Zhu Jianhua,CHN,1963-05-29,1,Shanghai,1983-09-22,1983,20
+55,2.38,False,Patrik Sjöberg,SWE,1965-01-05,1,Eberstadt,1985-06-16,1985,20
+55,2.38,False,Igor Paklin,KGZ,1963-06-15,1,Rieti,1986-09-07,1986,23
+55,2.38,False,Patrik Sjöberg,SWE,1965-01-05,1,Roma,1987-09-06,1987,22
+55,2.38,False,Gennadiy Avdeyenko,UKR,1963-11-04,2=,Roma,1987-09-06,1987,24
+55,2.38,False,Igor Paklin,KGZ,1963-06-15,2=,Roma,1987-09-06,1987,24
+55,2.38,False,Gennadiy Avdeyenko,UKR,1963-11-04,1,Seoul,1987-10-02,1987,24
+55,2.38,False,Javier Sotomayor,CUB,1967-10-13,1,Kvarnsveden,1988-06-19,1988,21
+55,2.38,False,Sergey Malchenko,RUS,1963-11-02,1,Banská Bystrica,1988-09-04,1988,25
+55,2.38,False,Gennadiy Avdeyenko,UKR,1963-11-04,1,Seoul,1988-09-25,1988,25
+55,2.38,True,Hollis Conway,USA,1967-01-08,1,Provo,1989-06-03,1989,22
+55,2.38,False,Javier Sotomayor,CUB,1967-10-13,1,Saint-Denis,1989-06-23,1989,22
+55,2.38,False,Hollis Conway,USA,1967-01-08,1,Malmö,1990-08-07,1990,23
+55,2.38,False,Hollis Conway,USA,1967-01-08,1,Bruxelles,1990-08-10,1990,23
+55,2.38,False,Charles Austin,USA,1967-12-19,1,Tokyo,1991-09-01,1991,24
+55,2.38,False,Hollis Conway,USA,1967-01-08,1,Eberstadt,1993-07-03,1993,26
+55,2.38,False,Dragutin Topic,SRB,1971-03-12,1,Beograd,1993-08-01,1993,22
+55,2.38,False,Javier Sotomayor,CUB,1967-10-13,1,Rhede,1993-08-06,1993,26
+55,2.38,False,Troy Kemp,BAH,1966-06-18,1,Nice,1995-07-12,1995,29
+55,2.38,False,Artur Partyka,POL,1969-07-25,1,Eberstadt,1996-08-18,1996,27
+55,2.38,False,Jacques Freitag,RSA,1982-06-11,1,Oudtshoorn,2005-03-05,2005,23
+55,2.38,False,Andrey Sokolovskiy,UKR,1978-07-16,1,Roma,2005-07-08,2005,27
+55,2.38,False,Andrey Silnov,RUS,1984-09-09,1,London,2008-07-25,2008,24
+55,2.38,False,Bogdan Bondarenko,UKR,1989-08-30,1,London,2013-07-26,2013,24
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,2,Moskva,2013-08-15,2013,22
+55,2.38,False,Derek Drouin,CAN,1990-03-06,3,Moskva,2013-08-15,2013,23
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,3,Lausanne,2014-07-03,2014,23
+55,2.38,False,Bogdan Bondarenko,UKR,1989-08-30,1,Székesfehérvár,2014-07-08,2014,25
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Birmingham,2014-08-24,2014,23
+55,2.38,False,Bogdan Bondarenko,UKR,1989-08-30,2,Birmingham,2014-08-24,2014,25
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Shanghai,2015-05-17,2015,24
+55,2.38,False,Zhang Guowei,CHN,1991-06-04,2,Eugene,2015-05-30,2015,24
+55,2.38,False,Derek Drouin,CAN,1990-03-06,1,Eberstadt,2016-07-17,2016,26
+55,2.38,False,Derek Drouin,CAN,1990-03-06,1,Rio de Janeiro,2016-08-16,2016,26
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Oslo,2017-06-15,2017,26
+55,2.38,False,Danyil Lysenko,RUS,1997-05-19,2,Eberstadt,2017-08-27,2017,20
+55,2.38,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Ostrava,2018-06-13,2018,27
+92,2.37,False,Zhu Jianhua,CHN,1963-05-29,1,Beijing,1983-06-11,1983,20
+92,2.37,False,Valeriy Sereda,RUS,1959-06-30,1,Rieti,1984-09-02,1984,25
+92,2.37,False,Carlo Thränhardt,GER,1957-07-05,2,Rieti,1984-09-02,1984,27
+92,2.37,False,Igor Paklin,KGZ,1963-06-15,1,Köln,1986-08-17,1986,23
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Athínai,1987-06-20,1987,20
+92,2.37,False,Tom McCants,USA,1962-11-27,1,Columbus,1988-05-08,1988,26
+92,2.37,False,Jerome Carter,USA,1963-03-25,2,Columbus,1988-05-08,1988,25
+92,2.37,False,Sorin Matei,ROU,1963-07-06,1,Bucuresti,1988-06-11,1988,25
+92,2.37,False,Patrik Sjöberg,SWE,1965-01-05,1,Nice,1988-07-10,1988,23
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Bratislava,1989-06-14,1989,22
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Oslo,1989-07-01,1989,22
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Stockholm,1989-07-03,1989,22
+92,2.37,False,Gennadiy Avdeyenko,UKR,1963-11-04,2,Stockholm,1989-07-03,1989,26
+92,2.37,False,Patrik Sjöberg,SWE,1965-01-05,1,New York City,1989-07-22,1989,24
+92,2.37,False,Hollis Conway,USA,1967-01-08,1,Helsinki,1990-06-27,1990,23
+92,2.37,False,Dragutin Topic,SRB,1971-03-12,1,Plovdiv,1990-08-12,1990,19
+92,2.37,False,Hollis Conway,USA,1967-01-08,1,Zürich,1990-08-15,1990,23
+92,2.37,False,Sorin Matei,ROU,1963-07-06,2,Zürich,1990-08-15,1990,27
+92,2.37,False,Sergey Dymchenko,UKR,1967-08-23,1,Kyiv,1990-09-16,1990,23
+92,2.37,False,Hollis Conway,USA,1967-01-08,1,Sheffield,1991-07-25,1991,24
+92,2.37,False,Steve Smith,GBR,1973-03-29,1,Seoul,1992-09-20,1992,19
+92,2.37,False,Troy Kemp,BAH,1966-06-18,2,Pau,1993-06-26,1993,27
+92,2.37,False,Artur Partyka,POL,1969-07-25,2,Stuttgart,1993-08-22,1993,24
+92,2.37,False,Steve Smith,GBR,1973-03-29,3,Stuttgart,1993-08-22,1993,20
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Roma,1994-06-08,1994,27
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Lausanne,1994-07-06,1994,27
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Madrid,1994-09-06,1994,27
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Eberstadt,1995-07-09,1995,28
+92,2.37,False,Troy Kemp,BAH,1966-06-18,2,Eberstadt,1995-07-09,1995,29
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Salamanca,1995-07-18,1995,28
+92,2.37,False,Troy Kemp,BAH,1966-06-18,1,Göteborg,1995-08-08,1995,29
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,2,Göteborg,1995-08-08,1995,28
+92,2.37,False,Charles Austin,USA,1967-12-19,1,San Marcos,1996-04-20,1996,29
+92,2.37,False,Artur Partyka,POL,1969-07-25,2,Atlanta,1996-07-28,1996,27
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Athínai,1997-08-06,1997,30
+92,2.37,False,Javier Sotomayor,CUB,1967-10-13,1,Maracaibo,1998-08-20,1998,31
+92,2.37,False,Vyacheslav Voronin,RUS,1974-04-05,1,Sevilla,1999-08-23,1999,25
+92,2.37,False,Vyacheslav Voronin,RUS,1974-04-05,1,Eberstadt,2001-08-19,2001,27
+92,2.37,False,Jacques Freitag,RSA,1982-06-11,1,Durban,2002-03-23,2002,20
+92,2.37,False,Andrey Silnov,RUS,1984-09-09,1,Monaco,2006-08-20,2006,22
+92,2.37,False,Stefan Holm,SWE,1976-05-25,1,Athínai,2008-07-13,2008,32
+92,2.37,False,Jesse Williams,USA,1983-12-27,1,Eugene,2011-06-26,2011,28
+92,2.37,False,Ivan Ukhov,RUS,1986-03-29,1,Opole,2012-06-06,2012,26
+92,2.37,False,Andrey Silnov,RUS,1984-09-09,2,Cheboksary,2012-07-05,2012,28
+92,2.37,False,Robbie Grabarz,GBR,1987-10-03,2,Lausanne,2012-08-23,2012,25
+92,2.37,False,Erik Kynard,USA,1991-02-03,2,Lausanne,2013-07-04,2013,22
+92,2.37,False,Derek Drouin,CAN,1990-03-06,1=,Ad-Dawhah,2014-05-09,2014,24
+92,2.37,False,Erik Kynard,USA,1991-02-03,1=,Ad-Dawhah,2014-05-09,2014,23
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,3,Ad-Dawhah,2014-05-09,2014,23
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,2,Monaco,2014-07-18,2014,23
+92,2.37,False,Bogdan Bondarenko,UKR,1989-08-30,1,Marrakesh,2014-09-13,2014,25
+92,2.37,False,Bogdan Bondarenko,UKR,1989-08-30,1,Kawasaki,2015-05-10,2015,26
+92,2.37,False,Erik Kynard,USA,1991-02-03,1,Eugene,2015-06-26,2015,24
+92,2.37,False,Derek Drouin,CAN,1990-03-06,1,Toronto,2015-07-25,2015,25
+92,2.37,False,Derek Drouin,CAN,1990-03-06,1,Eberstadt,2015-08-02,2015,25
+92,2.37,False,Gianmarco Tamberi,ITA,1992-06-01,2,Eberstadt,2015-08-02,2015,23
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Birmingham,2016-06-05,2016,25
+92,2.37,False,Bogdan Bondarenko,UKR,1989-08-30,2,Monaco,2016-07-15,2016,27
+92,2.37,False,Donald Thomas,BAH,1984-07-01,1,Székesfehérvár,2016-07-18,2016,32
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Opole,2017-06-04,2017,26
+92,2.37,False,Danyil Lysenko,RUS,1997-05-19,1,Lausanne,2018-07-05,2018,21
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Ad-Dawhah,2019-10-04,2019,28
+92,2.37,False,Ilya Ivanyuk,RUS,1993-03-09,1,Smolensk,2021-05-17,2021,28
+92,2.37,False,Maksim Nedasekau,BLR,1998-01-21,1,Székesfehérvár,2021-07-06,2021,23
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,1=,Tokyo,2021-08-01,2021,30
+92,2.37,False,Gianmarco Tamberi,ITA,1992-06-01,1=,Tokyo,2021-08-01,2021,29
+92,2.37,False,Maksim Nedasekau,BLR,1998-01-21,3,Tokyo,2021-08-01,2021,23
+92,2.37,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eugene,2022-07-18,2022,31
+92,2.37,False,Gianmarco Tamberi,ITA,1992-06-01,1,Roma,2024-06-11,2024,32
+161,2.36,False,Gerd Wessig,GDR,1959-07-16,1,Moskva,1980-08-01,1980,21
+161,2.36,False,Sergey Zasimovich,KGZ,1962-09-06,1,Tashkent,1984-05-05,1984,22
+161,2.36,False,Carlo Thränhardt,GER,1957-07-05,2,Eberstadt,1984-06-10,1984,27
+161,2.36,False,Dietmar Mögenburg,GER,1961-08-15,3,Eberstadt,1984-06-10,1984,23
+161,2.36,False,Eddy Annijs,BEL,1958-12-15,1,Gent,1985-05-26,1985,27
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Santiago de Cuba,1986-02-23,1986,19
+161,2.36,False,Patrik Sjöberg,SWE,1965-01-05,1,Eberstadt,1987-06-07,1987,22
+161,2.36,False,Jim Howard,USA,1959-09-11,1,Rehlingen,1987-06-08,1987,28
+161,2.36,False,Patrik Sjöberg,SWE,1965-01-05,1,Oslo,1987-08-05,1987,22
+161,2.36,False,Ján Zvara,CZE,1963-02-12,1,Praha,1987-08-23,1987,24
+161,2.36,False,Sorin Matei,ROU,1963-07-06,1,Hamamatsu,1988-05-08,1988,25
+161,2.36,False,Rudolf Povarnitsyn,UKR,1962-06-13,1,Bratislava,1988-06-09,1988,26
+161,2.36,False,Gennadiy Avdeyenko,UKR,1963-11-04,1,Tallinn,1988-07-06,1988,25
+161,2.36,False,Sergey Malchenko,RUS,1963-11-02,1,Dnyepropetrovsk,1988-07-17,1988,25
+161,2.36,False,Igor Paklin,KGZ,1963-06-15,1,Vilnius,1988-08-28,1988,25
+161,2.36,False,Hollis Conway,USA,1967-01-08,2,Seoul,1988-09-25,1988,21
+161,2.36,False,Rudolf Povarnitsyn,UKR,1962-06-13,3=,Seoul,1988-09-25,1988,26
+161,2.36,False,Patrik Sjöberg,SWE,1965-01-05,3=,Seoul,1988-09-25,1988,23
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,La Habana,1989-05-14,1989,22
+161,2.36,False,Patrik Sjöberg,SWE,1965-01-05,1,Zürich,1989-08-16,1989,24
+161,2.36,False,Patrik Sjöberg,SWE,1965-01-05,1,Rieti,1989-09-03,1989,24
+161,2.36,False,Nick Saunders,BER,1963-09-14,1,Auckland,1990-02-01,1990,27
+161,2.36,False,Hollis Conway,USA,1967-01-08,1,Norwalk,1990-06-15,1990,23
+161,2.36,False,Doug Nordquist,USA,1958-12-20,2,Norwalk,1990-06-15,1990,32
+161,2.36,False,Sorin Matei,ROU,1963-07-06,1,Eberstadt,1990-06-16,1990,27
+161,2.36,False,Sorin Matei,ROU,1963-07-06,1,Stockholm,1990-07-02,1990,27
+161,2.36,False,Sorin Matei,ROU,1963-07-06,1,Lausanne,1990-07-12,1990,27
+161,2.36,False,Georgi Dakov,BUL,1967-10-21,2,Bruxelles,1990-08-10,1990,23
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Jerez de la Frontera,1990-09-03,1990,23
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,La Habana,1991-05-11,1991,24
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Eberstadt,1991-06-02,1991,24
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,2,Tokyo,1991-09-01,1991,24
+161,2.36,False,Hollis Conway,USA,1967-01-08,3,Tokyo,1991-09-01,1991,24
+161,2.36,False,Dalton Grant,GBR,1966-04-08,4,Tokyo,1991-09-01,1991,25
+161,2.36,False,Lábros Papakóstas,GRE,1969-10-20,1,Athínai,1992-06-21,1992,23
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Eberstadt,1992-07-04,1992,25
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Zürich,1992-08-19,1992,25
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,2,Eberstadt,1993-07-03,1993,26
+161,2.36,False,Artur Partyka,POL,1969-07-25,3,Eberstadt,1993-07-03,1993,24
+161,2.36,False,Troy Kemp,BAH,1966-06-18,4,Eberstadt,1993-07-03,1993,27
+161,2.36,False,Dragutin Topic,SRB,1971-03-12,1,Beograd,1993-07-04,1993,22
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Sheffield,1993-08-29,1993,26
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,São Paulo,1994-05-21,1994,27
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Berlin,1994-08-30,1994,27
+161,2.36,False,Javier Sotomayor,CUB,1967-10-13,1,Duisburg,1995-06-18,1995,28
+161,2.36,False,Artur Partyka,POL,1969-07-25,1,Sopot,1996-06-15,1996,27
+161,2.36,False,Charles Austin,USA,1967-12-19,1,Tokyo,1996-09-16,1996,29
+161,2.36,False,Tim Forsyth,AUS,1973-08-17,1,Melbourne,1997-03-02,1997,24
+161,2.36,False,Sergey Klyugin,RUS,1974-03-24,1,Zürich,1998-08-12,1998,24
+161,2.36,False,Steve Smith,GBR,1973-03-29,1,Gateshead,1999-06-27,1999,26
+161,2.36,False,Konstantin Matusevich,ISR,1971-01-25,1,Perth,2000-02-05,2000,29
+161,2.36,False,Vyacheslav Voronin,RUS,1974-04-05,1,Eberstadt,2000-07-23,2000,26
+161,2.36,False,Martin Buß,GER,1976-04-07,1,Edmonton,2001-08-08,2001,25
+161,2.36,False,Andrey Sokolovskiy,UKR,1978-07-16,1,Berdychiv,2002-09-07,2002,24
+161,2.36,False,Aleksander Walerianczyk,POL,1982-09-01,1,Bydgoszcz,2003-07-20,2003,21
+161,2.36,False,Stefan Holm,SWE,1976-05-25,1,Eberstadt,2004-07-18,2004,28
+161,2.36,False,Stefan Holm,SWE,1976-05-25,1,Athínai,2004-08-22,2004,28
+161,2.36,False,Michal Bieniek,POL,1984-05-17,1,Biala Podlaska,2005-05-28,2005,21
+161,2.36,False,Stefan Holm,SWE,1976-05-25,2=,Roma,2005-07-08,2005,29
+161,2.36,False,Jaroslav Bába,CZE,1984-09-02,2=,Roma,2005-07-08,2005,21
+161,2.36,False,Andrey Silnov,RUS,1984-09-09,1,Göteborg,2006-08-09,2006,22
+161,2.36,True,Dusty Jonas,USA,1986-04-19,1,Boulder,2008-05-18,2008,22
+161,2.36,False,Andrey Silnov,RUS,1984-09-09,1,Beijing,2008-08-19,2008,24
+161,2.36,False,Ivan Ukhov,RUS,1986-03-29,1,Opole,2010-09-11,2010,24
+161,2.36,False,Aleksey Dmitrik,RUS,1984-04-12,1,Cheboksary,2011-07-23,2011,27
+161,2.36,False,Aleksandr Shustov,RUS,1984-08-13,2,Cheboksary,2011-07-23,2011,27
+161,2.36,False,Andrey Silnov,RUS,1984-09-09,1,London,2011-08-06,2011,27
+161,2.36,False,Jesse Williams,USA,1983-12-27,1,New York City,2012-06-09,2012,29
+161,2.36,False,Robbie Grabarz,GBR,1987-10-03,2,New York City,2012-06-09,2012,25
+161,2.36,False,Erik Kynard,USA,1991-02-03,2,Eugene,2013-06-01,2013,22
+161,2.36,False,Derek Drouin,CAN,1990-03-06,3,Eugene,2013-06-01,2013,23
+161,2.36,False,Bogdan Bondarenko,UKR,1989-08-30,1,Birmingham,2013-06-30,2013,24
+161,2.36,False,Erik Kynard,USA,1991-02-03,2,London,2013-07-26,2013,22
+161,2.36,False,Bogdan Bondarenko,UKR,1989-08-30,1,Rieti,2014-09-07,2014,25
+161,2.36,False,Zhang Guowei,CHN,1991-06-04,1,Oslo,2015-06-11,2015,24
+161,2.36,False,Bogdan Bondarenko,UKR,1989-08-30,1,Rabat,2015-06-14,2015,26
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Székesfehérvár,2015-07-07,2015,24
+161,2.36,False,Majed El Dein Ghazal,SYR,1987-04-21,1,Beijing,2016-05-18,2016,29
+161,2.36,False,Gianmarco Tamberi,ITA,1992-06-01,1,Rieti,2016-06-26,2016,24
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,2,Rio de Janeiro,2016-08-16,2016,25
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Ad-Dawhah,2017-05-05,2017,26
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Zürich,2017-08-24,2017,26
+161,2.36,False,Dzmitriy Nabokau,BLR,1996-01-20,1,Brest,2018-05-25,2018,22
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Eugene,2018-05-26,2018,27
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Oslo,2018-06-07,2018,27
+161,2.36,False,Danyil Lysenko,RUS,1997-05-19,2,Ostrava,2018-06-13,2018,21
+161,2.36,False,Brandon Starc,AUS,1993-11-24,1,Eberstadt,2018-08-26,2018,25
+161,2.36,False,JuVaughn Harrison,USA,1999-04-30,1,College Station,2021-05-14,2021,22
+161,2.36,False,Mutaz Essa Barshim,QAT,1991-06-24,1,Chorzów,2023-07-16,2023,32
+161,2.36,False,Gianmarco Tamberi,ITA,1992-06-01,1,Budapest,2023-08-22,2023,31
+161,2.36,False,JuVaughn Harrison,USA,1999-04-30,2,Budapest,2023-08-22,2023,24
+161,2.36,False,Hamish Kerr,NZL,1996-08-17,1,Saint-Denis,2024-08-10,2024,28
+161,2.36,False,Shelby McEwen,USA,1996-04-06,2,Saint-Denis,2024-08-10,2024,28
+161,2.36,False,Hamish Kerr,NZL,1996-08-17,1,Tokyo,2025-09-16,2025,29
