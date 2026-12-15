@@ -1,4 +1,4 @@
-# High-Jump-Analysis# Elite High Jump Performance Analysis
+# High-Jump-Analysis Elite High Jump Performance Analysis
 
 A data science project exploring every men's outdoor high jump of **2.36m or higher** ever recorded, and whether an athlete's own height plays a role in how high they can jump.
 
